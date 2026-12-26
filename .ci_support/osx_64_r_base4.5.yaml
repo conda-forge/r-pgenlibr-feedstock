@@ -19,7 +19,7 @@ cxx_compiler:
 cxx_compiler_version:
 - '22'
 libdeflate:
-- '1.26'
+- '1.27'
 macos_machine:
 - x86_64-apple-darwin13.4.0
 pin_run_as_build:
