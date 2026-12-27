@@ -3,7 +3,7 @@
 
 package:
   name: r-pgenlibr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 64c350efc0de82ac4e16e4f94798a3f834cd967713ceb6d029396eca0dbc4365
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
